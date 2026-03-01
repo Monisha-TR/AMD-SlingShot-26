@@ -1,0 +1,101 @@
+{
+  "output_root": "D:\\AMD SlingShot\\prepared_dataset\\ic_die_defects_yolo",
+  "classes": [
+    "void_defect",
+    "missing_ball_bga"
+  ],
+  "per_split": {
+    "train": {
+      "images_total": 335,
+      "labels_written": 335,
+      "objects_written": 2894,
+      "images_missing_label": 0,
+      "label_lines_invalid": 0
+    },
+    "valid": {
+      "images_total": 34,
+      "labels_written": 34,
+      "objects_written": 315,
+      "images_missing_label": 0,
+      "label_lines_invalid": 0
+    },
+    "test": {
+      "images_total": 17,
+      "labels_written": 17,
+      "objects_written": 190,
+      "images_missing_label": 0,
+      "label_lines_invalid": 0
+    }
+  },
+  "per_source_split": {
+    "void": {
+      "train": {
+        "images_total": 148,
+        "labels_written": 148,
+        "objects_written": 2459,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      },
+      "valid": {
+        "images_total": 18,
+        "labels_written": 18,
+        "objects_written": 217,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      },
+      "test": {
+        "images_total": 10,
+        "labels_written": 10,
+        "objects_written": 147,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      }
+    },
+    "missing_ball_bga": {
+      "train": {
+        "images_total": 37,
+        "labels_written": 37,
+        "objects_written": 435,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      },
+      "valid": {
+        "images_total": 11,
+        "labels_written": 11,
+        "objects_written": 98,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      },
+      "test": {
+        "images_total": 6,
+        "labels_written": 6,
+        "objects_written": 43,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      }
+    },
+    "normal_background": {
+      "train": {
+        "images_total": 150,
+        "labels_written": 150,
+        "objects_written": 0,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      },
+      "valid": {
+        "images_total": 5,
+        "labels_written": 5,
+        "objects_written": 0,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      },
+      "test": {
+        "images_total": 1,
+        "labels_written": 1,
+        "objects_written": 0,
+        "images_missing_label": 0,
+        "label_lines_invalid": 0
+      }
+    }
+  }
+}

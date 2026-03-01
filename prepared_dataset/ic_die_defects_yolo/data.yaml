@@ -1,0 +1,6 @@
+train: ./train/images
+val: ./valid/images
+test: ./test/images
+
+nc: 2
+names: ['void_defect', 'missing_ball_bga']
